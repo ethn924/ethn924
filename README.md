@@ -29,6 +29,9 @@
   <a href="https://github.com/ethn924/unity-fps-project" target="_blank">
     <img src="https://img.shields.io/badge/Unity%206%20-%20FPS%20Roguelite-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity FPS Project"/>
   </a>
+  <a href="https://github.com/ethn924/la-roulotte-kit" target="_blank">
+    <img src="https://img.shields.io/badge/La%20Roulotte%20-%20API%20Backend-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="La Roulotte Kit"/>
+  </a>
   <a href="https://github.com/ethn924/yt-mp3-converter" target="_blank">
     <img src="https://img.shields.io/badge/YouTube%20%E2%86%92%20MP3-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YT to MP3 Converter"/>
   </a>
@@ -51,8 +54,12 @@
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=64DAFB" alt="React"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
   <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#"/>
   <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
@@ -78,8 +85,23 @@
     <td>PHP, MySQL, Java Swing</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/ethn924/first-car-site" target="_blank">first-car-site</a></td>
+    <td>Site vitrine pour First Car (VTC), réalisé lors du stage de 1ère année BTS SIO</td>
+    <td>HTML, CSS, JavaScript</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/ethn924/gestion-comptes-rendus" target="_blank">gestion-comptes-rendus</a></td>
+    <td>Gestion de comptes rendus : authentification, notifications par email (PHPMailer) — BTS SIO SLAM (AP1)</td>
+    <td>PHP, MySQL, PHPMailer</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/ethn924/routygo" target="_blank">routygo</a></td>
+    <td>Site de voyage : authentification, espace utilisateur, recherche de vols, formulaire de contact</td>
+    <td>PHP, MySQL</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/ethn924/app-meteo" target="_blank">app-meteo</a></td>
-    <td>Application météo avec API OpenWeatherMap (projet de stage)</td>
+    <td>Application météo avec API OpenWeatherMap + TimezoneDB (projet de stage)</td>
     <td>JS, OpenWeatherMap</td>
   </tr>
   <tr>
@@ -98,9 +120,44 @@
     <td>HTML, CSS, JavaScript</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/ethn924/quote-generator" target="_blank">quote-generator</a></td>
+    <td>Générateur de citations aléatoires en français</td>
+    <td>HTML, CSS, JavaScript</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/ethn924/mot-mystere" target="_blank">mot-mystere</a></td>
+    <td>Jeu de lettres : deviner un mot français en six essais (projet de cours)</td>
+    <td>React, JavaScript</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/ethn924/testGithub" target="_blank">testGithub</a></td>
     <td>Dépôt d'exercices Git</td>
     <td>Git</td>
+  </tr>
+</table>
+
+<h3>⚙️ Backend / API</h3>
+
+<table>
+  <tr>
+    <td align="center"><b>Projet</b></td>
+    <td align="center"><b>Description</b></td>
+    <td align="center"><b>Stack</b></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/ethn924/la-roulotte-kit" target="_blank">la-roulotte-kit</a></td>
+    <td>API de restauration (menu, commandes, stocks, auth JWT) — projet Sup de Vinci, architecture KISS</td>
+    <td>TypeScript, Express, Prisma, SQLite</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/ethn924/tp-recif" target="_blank">tp-recif</a></td>
+    <td>API d'adoption de poissons « Le Récif » — TP de refactoring (KISS, SOLID, design patterns)</td>
+    <td>TypeScript, Express, SQLite</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/ethn924/stocklite-evaluation" target="_blank">stocklite-evaluation</a></td>
+    <td>Gestionnaire de stock en ligne de commande — tests, ESLint, CI GitHub Actions (évaluation en binôme)</td>
+    <td>Node.js, node:test, GitHub Actions</td>
   </tr>
 </table>
 
@@ -116,6 +173,16 @@
     <td><a href="https://github.com/ethn924/bibliotheque-java" target="_blank">bibliotheque-java</a></td>
     <td>Gestion de bibliothèque, architecture MVC/DAO (Swing, JDBC) — Projet BTS SIO</td>
     <td>Java, Swing, JDBC</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/ethn924/mini-jeux-java" target="_blank">mini-jeux-java</a></td>
+    <td>4 mini-jeux en console (Bataille Navale, Calculatrice, Devine le Nombre, Shi Fumi) — architecture MVC</td>
+    <td>Java</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/ethn924/pack-f1" target="_blank">pack-f1</a></td>
+    <td>Projet F1 en 3 étapes : nettoyage de données (Python), classements (Java), affichage (JavaScript)</td>
+    <td>Java, Python, JavaScript</td>
   </tr>
 </table>
 
@@ -140,13 +207,13 @@
 
 <p align="center">
   <a href="https://github.com/ethn924" target="_blank">
-    <img src="https://img.shields.io/badge/repos-19-blue?style=flat-square&logo=github&logoColor=white" alt="Repos publics"/>
+    <img src="https://img.shields.io/badge/repos-21-blue?style=flat-square&logo=github&logoColor=white" alt="Repos publics"/>
   </a>
   <a href="https://github.com/ethn924?tab=followers" target="_blank">
     <img src="https://img.shields.io/badge/followers-2-green?style=flat-square&logo=github&logoColor=white" alt="Followers"/>
   </a>
   <a href="https://github.com/ethn924?tab=following" target="_blank">
-    <img src="https://img.shields.io/badge/following-2-orange?style=flat-square&logo=github&logoColor=white" alt="Following"/>
+    <img src="https://img.shields.io/badge/following-3-orange?style=flat-square&logo=github&logoColor=white" alt="Following"/>
   </a>
 </p>
 
