@@ -34,7 +34,7 @@
   <tr>
     <td width="33%" align="center">
       <b>🔒 SlugFlow</b> <sub>(dépôt privé)</sub><br/>
-      <b>FPS roguelite solo</b> sous <b>Unity 6 (URP, C#, New Input System)</b> — pilier « combat à flow » : gunplay nerveux, enchaînements de kills qui gardent l'élan, feedback fort (VFX / juice).<br/>
+      <b>FPS roguelite solo</b> sous <b>Unity 6 (URP, C#)</b> — « combat à flow » : gunplay nerveux et enchaînements de kills.<br/>
       <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity"/>
       <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#"/>
       <img src="https://img.shields.io/badge/Priv%C3%A9-lightgrey?style=flat-square&logo=lock&logoColor=black" alt="Privé"/>
