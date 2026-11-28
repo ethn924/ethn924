@@ -32,22 +32,14 @@
 
 <table>
   <tr>
-    <td width="50%" align="center">
-      <b>🎮 unity-fps-project</b><br/>
-      Mon premier jeu vidéo : un FPS sous <b>Unity 6 (URP, C#)</b> — armes, munitions, cibles et objets destructibles.<br/>
-      <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity"/>
-      <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#"/>
-    </td>
-    <td width="50%" align="center">
+    <td width="33%" align="center">
       <b>🔒 SlugFlow</b> <sub>(dépôt privé)</sub><br/>
       <b>FPS roguelite solo</b> sous <b>Unity 6 (URP, C#, New Input System)</b> — pilier « combat à flow » : gunplay nerveux, enchaînements de kills qui gardent l'élan, feedback fort (VFX / juice).<br/>
       <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity"/>
       <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#"/>
       <img src="https://img.shields.io/badge/Priv%C3%A9-lightgrey?style=flat-square&logo=lock&logoColor=black" alt="Privé"/>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
+    <td width="33%" align="center">
       <b>🍔 la-roulotte-kit</b><br/>
       <b>API de restauration</b> : menu, commandes, gestion du stock et authentification JWT. Architecture KISS, tests de recette automatisés.<br/>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
@@ -55,7 +47,7 @@
       <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma"/>
       <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
     </td>
-    <td width="50%" align="center">
+    <td width="33%" align="center">
       <b>🚗 first-car-reservation</b><br/>
       Plateforme de réservation <b>VTC</b> (PHP/MySQL) + application desktop <b>Java Swing</b> — stage 2e année BTS SIO.<br/>
       <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
@@ -202,21 +194,6 @@
     <td><a href="https://github.com/ethn924/pack-f1" target="_blank">pack-f1</a></td>
     <td>Projet F1 en 3 étapes : nettoyage de données (Python), classements (Java), affichage (JavaScript)</td>
     <td>Java, Python, JavaScript</td>
-  </tr>
-</table>
-
-<h3>🎮 Jeu vidéo</h3>
-
-<table>
-  <tr>
-    <td align="center"><b>Projet</b></td>
-    <td align="center"><b>Description</b></td>
-    <td align="center"><b>Stack</b></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/ethn924/unity-fps-project" target="_blank">unity-fps-project</a></td>
-    <td>Mon premier jeu : un FPS sous Unity 6 (URP) — armes, munitions, cibles</td>
-    <td>Unity, C#</td>
   </tr>
 </table>
 
