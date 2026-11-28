@@ -21,30 +21,40 @@
   </a>
 </p>
 
+<p align="center">
+  <i>Je conçois des applications web (PHP, Java, Node.js/TypeScript) et des prototypes de jeux vidéo (Unity/C#).<br/>
+  J'aime les projets qui allient <b>propreté du code</b>, <b>sécurité</b> et <b>utilité concrète</b>.</i>
+</p>
+
 <hr/>
 
-<h2 align="center">🚀 En ce moment</h2>
+<h2 align="center">🚀 Projets en vedette</h2>
 
-<p align="center">
-  <a href="https://github.com/ethn924/unity-fps-project" target="_blank">
-    <img src="https://img.shields.io/badge/Unity%206%20-%20FPS%20Roguelite-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity FPS Project"/>
-  </a>
-  <a href="https://github.com/ethn924/la-roulotte-kit" target="_blank">
-    <img src="https://img.shields.io/badge/La%20Roulotte%20-%20API%20Backend-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="La Roulotte Kit"/>
-  </a>
-  <a href="https://github.com/ethn924/yt-mp3-converter" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube%20%E2%86%92%20MP3-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YT to MP3 Converter"/>
-  </a>
-  <a href="https://github.com/ethn924/first-car-reservation" target="_blank">
-    <img src="https://img.shields.io/badge/VTC%20Reservation-PHP%20%2B%20MySQL-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="VTC Reservation"/>
-  </a>
-</p>
-
-<p align="center">
-  🎮 Je développe des prototypes de jeux sous <b>Unity 6 (URP, C#)</b><br/>
-  🌱 J'apprends : <b>architecture logicielle, sécurité web, React</b><br/>
-  🛠 Je maintiens plusieurs projets web et outils personnels
-</p>
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <b>🎮 unity-fps-project</b><br/>
+      Mon premier jeu vidéo : un FPS sous <b>Unity 6 (URP, C#)</b> — armes, munitions, cibles et objets destructibles.<br/>
+      <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity"/>
+      <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#"/>
+    </td>
+    <td width="33%" align="center">
+      <b>🍔 la-roulotte-kit</b><br/>
+      <b>API de restauration</b> : menu, commandes, gestion du stock et authentification JWT. Architecture KISS, tests de recette automatisés.<br/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/>
+      <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma"/>
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
+    </td>
+    <td width="33%" align="center">
+      <b>🚗 first-car-reservation</b><br/>
+      Plateforme de réservation <b>VTC</b> (PHP/MySQL) + application desktop <b>Java Swing</b> — stage 2e année BTS SIO.<br/>
+      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+    </td>
+  </tr>
+</table>
 
 <hr/>
 
@@ -69,7 +79,7 @@
 
 <hr/>
 
-<h2 align="center">📂 Projets</h2>
+<h2 align="center">📂 Tous les projets</h2>
 
 <h3>🌐 Web</h3>
 
@@ -102,7 +112,7 @@
   <tr>
     <td><a href="https://github.com/ethn924/app-meteo" target="_blank">app-meteo</a></td>
     <td>Application météo avec API OpenWeatherMap + TimezoneDB (projet de stage)</td>
-    <td>JS, OpenWeatherMap</td>
+    <td>JavaScript, OpenWeatherMap</td>
   </tr>
   <tr>
     <td><a href="https://github.com/ethn924/youtube-to-mp3" target="_blank">youtube-to-mp3</a></td>
@@ -111,7 +121,7 @@
   </tr>
   <tr>
     <td><a href="https://github.com/ethn924/yt-mp3-converter" target="_blank">yt-mp3-converter</a></td>
-    <td>Convertisseur YouTube → MP3 local et autonome</td>
+    <td>Convertisseur YouTube → MP3 local et autonome (lancement en un double-clic sous Windows)</td>
     <td>Node.js, Express, yt-dlp, FFmpeg</td>
   </tr>
   <tr>
@@ -146,7 +156,7 @@
   </tr>
   <tr>
     <td><a href="https://github.com/ethn924/la-roulotte-kit" target="_blank">la-roulotte-kit</a></td>
-    <td>API de restauration (menu, commandes, stocks, auth JWT) — projet Sup de Vinci, architecture KISS</td>
+    <td>API de restauration (menu, commandes, stock, auth JWT) — projet Sup de Vinci, architecture KISS</td>
     <td>TypeScript, Express, Prisma, SQLite</td>
   </tr>
   <tr>
@@ -203,18 +213,20 @@
 
 <hr/>
 
-<h2 align="center">📊 Stats</h2>
+<h2 align="center">🎓 Formation</h2>
 
 <p align="center">
-  <a href="https://github.com/ethn924" target="_blank">
-    <img src="https://img.shields.io/badge/repos-21-blue?style=flat-square&logo=github&logoColor=white" alt="Repos publics"/>
-  </a>
-  <a href="https://github.com/ethn924?tab=followers" target="_blank">
-    <img src="https://img.shields.io/badge/followers-2-green?style=flat-square&logo=github&logoColor=white" alt="Followers"/>
-  </a>
-  <a href="https://github.com/ethn924?tab=following" target="_blank">
-    <img src="https://img.shields.io/badge/following-3-orange?style=flat-square&logo=github&logoColor=white" alt="Following"/>
-  </a>
+  <b>Bachelor Développeur Full Stack</b> — Sup de Vinci (La Défense)<br/>
+  <b>BTS SIO option SLAM</b> — Solutions Logicielles et Applications Métier
+</p>
+
+<hr/>
+
+<h2 align="center">📊 Statistiques GitHub</h2>
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ethn924&show_icons=true&theme=tokyonight&hide_border=true" alt="Statistiques GitHub"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ethn924&layout=compact&theme=tokyonight&hide_border=true" alt="Langages les plus utilisés"/>
 </p>
 
 <hr/>
